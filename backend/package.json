@@ -1,0 +1,14 @@
+{
+  "name": "student-management-backend",
+  "version": "1.0.0",
+  "description": "Node.js backend for Student Management",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "mysql2": "^3.14.0"
+  }
+}
